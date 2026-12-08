@@ -44,11 +44,10 @@ https://github.com/user-attachments/assets/dee18f10-94d9-419f-ac2e-636b58062d1c
 
 ## 🚀 Code Release
 
-- ⬜ Showcase-4K (training dataset)
-- ⬜ ShowcaseBench (evaluation benchmark)
-- ⬜ Model weights
 - ✅ Inference code
 - ✅ Training code
+- ⬜ Showcase-4K (training dataset)
+- ⬜ ShowcaseBench (evaluation benchmark)
 
 Give this repo a ⭐ to stay in the loop as each item above goes public.
 
