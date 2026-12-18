@@ -19,8 +19,8 @@ Hoonjin Jung<sup>3</sup> ·
 
 [![arXiv](https://img.shields.io/badge/arXiv-2610.35684-b31b1b.svg)](https://arxiv.org/abs/2610.35684)
 [![Page](https://img.shields.io/badge/Project-Homepage-blue.svg)](https://justin4ai.github.io/OmniShowcase/)
-![Showcase-4K](https://img.shields.io/badge/%F0%9F%A4%97_Showcase--4K-Dataset-fbbf24)
-![ShowcaseBench](https://img.shields.io/badge/%F0%9F%A4%97_ShowcaseBench-Dataset-fbbf24)
+[![Showcase-4K](https://img.shields.io/badge/%F0%9F%A4%97_Showcase--4K-Dataset-fbbf24)](https://huggingface.co/datasets/Justin4AI/Showcase-4K)
+[![ShowcaseBench](https://img.shields.io/badge/%F0%9F%A4%97_ShowcaseBench-Dataset-fbbf24)](https://huggingface.co/datasets/Justin4AI/ShowcaseBench)
 
 </div>
 
@@ -47,8 +47,8 @@ https://github.com/user-attachments/assets/dee18f10-94d9-419f-ac2e-636b58062d1c
 
 - ✅ Inference code
 - ✅ Training code
-- ✅ Showcase-4K (training dataset)
-- ✅ ShowcaseBench (evaluation benchmark)
+- ✅ [Showcase-4K](https://huggingface.co/datasets/Justin4AI/Showcase-4K) (training dataset)
+- ✅ [ShowcaseBench](https://huggingface.co/datasets/Justin4AI/ShowcaseBench) (evaluation benchmark)
 
 Give this repo a ⭐ to stay in the loop as each item above goes public.
 
