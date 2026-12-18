@@ -12,7 +12,8 @@ Hoonjin Jung<sup>3</sup> ·
 <sup>1</sup> KAIST AI &nbsp;&nbsp; <sup>2</sup> Inha University &nbsp;&nbsp; <sup>3</sup> FLIPTION
 <br/>
 <sub>* Equal contribution</sub>
-<br/><br/>
+
+<h3>ICLR 2027</h3>
 
 <a href="https://huggingface.co/papers/2610.35684"><img src="assets/hf-paper-of-the-day.svg" alt="#1 Paper of the Day on Hugging Face Daily Papers" width="224"></a>
 
