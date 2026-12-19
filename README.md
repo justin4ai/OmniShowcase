@@ -49,6 +49,7 @@ https://github.com/user-attachments/assets/dee18f10-94d9-419f-ac2e-636b58062d1c
 - ✅ Training code
 - ✅ [Showcase-4K](https://huggingface.co/datasets/Justin4AI/Showcase-4K) (training dataset)
 - ✅ [ShowcaseBench](https://huggingface.co/datasets/Justin4AI/ShowcaseBench) (evaluation benchmark)
+- ✅ Data generation pipeline ([`data_generation/`](data_generation/README.md))
 
 Give this repo a ⭐ to stay in the loop as each item above goes public.
 
@@ -126,7 +127,16 @@ The four views are ideally 90° apart (front, left, back, right), but photos fro
 
 The normal turntable gives the model the 3D shape of the subject. It does not depend on the camera trajectory of the output video.
 We reconstruct the subject from the four reference views with [MV-SAM3D](https://arxiv.org/abs/2603.11633), render the reconstruction from 25 evenly spaced views of a full turn at 15° elevation, and convert the rendered depth to surface normals on a white background.
-The code for this step will be released together with the model weights.
+The code for this step is in [`data_generation/`](data_generation/README.md). Set the MV-SAM3D path in `config.sh` and run from that folder, the first two commands in the MV-SAM3D environment:
+
+```bash
+source config.sh
+python scripts/mvsam3d/build_oc_mvsam3d.py --sample_dir /path/to/your_dataset/my_object
+python scripts/mvsam3d/render_depth_only.py --sample_dir /path/to/your_dataset/my_object
+python scripts/depth_to_normal.py --sample_dir /path/to/your_dataset/my_object
+```
+
+This writes `/path/to/your_dataset/my_object/normal.mp4`.
 
 </details>
 
@@ -215,6 +225,10 @@ See `python finetune.py --help` for all options.
 ### Resume Training
 
 Run the same command again. Training continues from the last checkpoint in the output folder.
+
+## 🏭 Data Generation
+
+The pipeline that builds Showcase-4K (rendering, scene compositing, reconstruction, VLM gates and captions) is in [`data_generation/`](data_generation/README.md).
 
 ## 🙏 Acknowledgements
 

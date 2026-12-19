@@ -1,0 +1,10 @@
+teddy_bear
+mug
+backpack
+camera
+guitar
+helmet
+teapot
+alarm_clock
+handbag
+vase

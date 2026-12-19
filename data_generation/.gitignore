@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+output/
+data/
+ext/
+assets/hdri_extra/
+.env
+*.env

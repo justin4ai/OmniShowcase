@@ -1,0 +1,15 @@
+numpy==1.26.4
+opencv-python-headless==4.9.0.80
+pillow==12.0.0
+imageio==2.37.2
+imageio-ffmpeg==0.6.0
+PyYAML==6.0.3
+trimesh==4.12.2
+objaverse==0.1.7
+openai==2.9.0
+transformers==4.57.3
+diffusers==0.36.0
+accelerate==1.12.0
+easydict==1.13
+einops==0.8.2
+ftfy==6.2.0
