@@ -21,7 +21,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--normal_frames", type=int, default=25)
     p.add_argument("--target_frames", type=int, default=80)
     p.add_argument("--num_inference_steps", type=int, default=50)
-    p.add_argument("--guidance_scale_text", type=float, default=5.0)
+    p.add_argument("--guidance_scale_text", type=float, default=3.5)
     p.add_argument("--guidance_scale_ref", type=float, default=5.0)
     p.add_argument("--fps", type=int, default=30)
     p.add_argument("--seed", type=int, default=42)
